@@ -1,9 +1,7 @@
-<p align="center">
-  <img src="assets/header.webp" alt="Raj Aryan" width="100%" />
-</p>
-
 <h1 align="center">Raj Aryan</h1>
-<p align="center">Full-stack engineer & founder · Bengaluru, India</p>
+<p align="center"><strong>Full-stack engineer & founder</strong><br />Bengaluru, India</p>
+
+<p align="center">Building backend systems, AI products and offline-first apps.</p>
 <p align="center">
   <a href="https://iamrajaryan.netlify.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rajaryanofficial/">LinkedIn</a> ·
@@ -13,7 +11,7 @@
 
 ## About
 
-I build full-stack products with a focus on backend systems, AI tools and offline-first mobile apps. I’m a founding member at **EDOPS**, where I work on a school LMS, and the founder of **Kvira**, a software studio.
+I’m a founding member at **EDOPS**, where I build software for schools, and the founder of **Kvira**, a software studio. I enjoy taking products from discovery to deployment, with particular interest in reliable backends and practical AI.
 
 I’m studying computer science at Polaris School of Technology and data science at IIT Madras.
 
@@ -26,7 +24,7 @@ I’m studying computer science at Polaris School of Technology and data science
 | [Scribble](https://github.com/raj-aryan-official/Scribble) | Multiplayer drawing game with synchronized canvases, scoring and voice chat. **Next.js, Express, WebSockets** |
 | [Notebook](https://github.com/raj-aryan-official/notebook) · [Live](https://newainotebook.netlify.app/) | AI study workspace that turns lecture notes into summaries, flashcards and concept maps. **React, NLP** |
 
-## Tools I use
+## Tech stack
 
 - **Languages:** Java, Python, TypeScript, Go, Dart
 - **Web & mobile:** React, Next.js, Flutter
@@ -44,7 +42,7 @@ I’m studying computer science at Polaris School of Technology and data science
 - **Polaris School of Technology** — B.Tech, Computer Science & Engineering (AI & ML), 2024–2028
 - **IIT Madras** — B.S., Data Science & Applications, 2024–present
 
-## GitHub activity
+## GitHub languages
 
 <p align="center">
   <img src="assets/languages.svg" width="430" alt="Public repositories by primary language" />
