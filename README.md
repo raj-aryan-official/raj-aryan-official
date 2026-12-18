@@ -40,9 +40,3 @@ I’m pursuing a B.Tech at Medhavi Skills University.
 ## Education
 
 - **Medhavi Skills University** — B.Tech, pursuing
-
-## GitHub languages
-
-<p align="center">
-  <img src="assets/languages.svg" width="430" alt="Public repositories by primary language" />
-</p>
