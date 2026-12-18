@@ -11,9 +11,9 @@
 
 ## About
 
-I’m a founding member at **EDOPS**, where I build software for schools, and the founder of **Kvira**, a software studio. I enjoy taking products from discovery to deployment, with particular interest in reliable backends and practical AI.
+I’m a founding member at **EDOPS**, where I build software for schools. I enjoy taking products from discovery to deployment, with particular interest in reliable backends and practical AI.
 
-I’m studying computer science at Polaris School of Technology and data science at IIT Madras.
+I’m pursuing a B.Tech at Medhavi Skills University.
 
 ## Selected projects
 
@@ -39,8 +39,7 @@ I’m studying computer science at Polaris School of Technology and data science
 
 ## Education
 
-- **Polaris School of Technology** — B.Tech, Computer Science & Engineering (AI & ML), 2024–2028
-- **IIT Madras** — B.S., Data Science & Applications, 2024–present
+- **Medhavi Skills University** — B.Tech, pursuing
 
 ## GitHub languages
 
