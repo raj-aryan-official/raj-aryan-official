@@ -40,3 +40,7 @@ I’m pursuing a B.Tech at Medhavi Skills University.
 ## Education
 
 - **Medhavi Skills University** — B.Tech, pursuing
+
+## Organizations
+
+- [Mifos Initiative](https://github.com/openMF) — GitHub organization
